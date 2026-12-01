@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "application",
+            "request": "launch",
+            "mainClass": "application",
+            "projectName": "dsa-project-starter"
+        },
+        {
+            "type": "java",
             "name": "Current File",
             "request": "launch",
             "mainClass": "${file}"
