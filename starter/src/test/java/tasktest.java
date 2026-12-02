@@ -1,4 +1,4 @@
-//This java file tests all of the methods and constructors located in Task.java
+//This java file tests all of the methods and constructors located in Task.java. This is not a part of our final demo
 public class tasktest 
 {
     public static void main(String[] args)

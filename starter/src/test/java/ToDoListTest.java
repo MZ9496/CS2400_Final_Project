@@ -1,5 +1,6 @@
 import java.util.Scanner;
 
+//This class tests all of the methods in ToDoList.java. It is not a part of our final demo.
 public class ToDoListTest 
 {
     public static void main(String[] args)
@@ -12,7 +13,7 @@ public class ToDoListTest
     l1.addTask("Vaccum", "Vaccum the kitchen, living room, and bathroom" , "December 7th");
     
     l1.viewTaskOneAtTime(keyboard);
-    /* 
+    
     try 
     {
     l1.markTaskAsComplete(3);
@@ -136,7 +137,6 @@ public class ToDoListTest
 
     l2.filterByCompleted();
     l2.filterByInProgress();
-    */
 
     
 
