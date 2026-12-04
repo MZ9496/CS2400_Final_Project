@@ -107,7 +107,6 @@ public class ToDoList
     */
     public void markTaskAsComplete(int idNum) throws NullPointerException, IndexOutOfBoundsException
     {
-        System.out.println("Please enter the ID(number) of the task you wish to be marked as complete.");
         int taskID = idNum - 1;
 
         if(toDoList.size() == 0)
@@ -131,7 +130,6 @@ public class ToDoList
     */
     public void markTaskAsInProgress(int idNum) throws NullPointerException, IndexOutOfBoundsException
     {
-        System.out.println("Please enter the ID(number) of the task you wish to be marked as complete.");
         int taskID = idNum - 1;
         
         if(toDoList.size() == 0)

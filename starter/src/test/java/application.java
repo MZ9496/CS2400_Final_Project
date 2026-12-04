@@ -47,8 +47,9 @@ public class application
             to verify that the input is valid. If not, it print out the error message defined in todolist.java
             */
             else if(userChoice == 4)
-            {
+            {  
                 list.filterByInProgress();
+                System.out.println("Please enter the ID number of the task you wish to be marked as complete.");
                 int userNum = keyboard.nextInt();
 
                 try
@@ -66,6 +67,7 @@ public class application
             else if(userChoice == 5)
             {
                 list.filterByCompleted();
+                System.out.println("Please enter the ID number of the task you wish to be marked as in-progress.");
                 int userNum = keyboard.nextInt();
                 try
                 {
