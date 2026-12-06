@@ -71,7 +71,7 @@ public class ToDoList
             while(userChoice == 1 || userChoice == 2)
             {
                 System.out.println("Enter either 1 to view next item in your to do list or enter 2 to quit.");
-                userChoice = keyboard.nextInt();
+                userChoice = readInt(keyboard);
 
                 if(listQueue.isEmpty())
                 {
@@ -212,5 +212,16 @@ public class ToDoList
         }
 
         listQueue.clear();
+    }
+
+    //This method verifies that the user input is valid. Thus, if a string is typed, it will prompt the user to try their selection again until they inputted a valid value
+    private static int readInt(Scanner keyboard)
+    {
+        while(!keyboard.hasNextInt())
+        {
+            System.out.println("Invalid input. Please enter an integer value");
+            keyboard.next();
+        }
+        return keyboard.nextInt();
     }
 }
