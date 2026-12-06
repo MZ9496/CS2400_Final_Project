@@ -101,49 +101,43 @@ public class ToDoList
         }
     }
     
-    /*This method takes in a ID number for a specified task and marks the tasks as complete. It first checks whether the linked-list is empty and throws an NullPointerException if so.
-    Then it decrements the parameter idNum by 1 so it matches the indexing of a linked-list. It then checks whether the user entered a valid ID and if not, throws an IndexOutOfBoundsException.
-    Finally, it retireves the specified task in the linked-list, changes it status to complete using changeStatusToComplete() from task.java, and then acknowledges the action to the user.
+    /*This method takes in a ID number for a specified task and marks the tasks as completed. It first checks whether the linked-list is empty and throws an NullPointerException if so.
+    Then it calls findTaskByID to ensure the task ID exists and if not, throws an IndexOutOfBoundsException. Finally, it changes it status to complete using changeStatusToComplete() from task.java, and then acknowledges the action to the user.
     */
     public void markTaskAsComplete(int idNum) throws NullPointerException, IndexOutOfBoundsException
     {
-        int taskID = idNum - 1;
-
-        if(toDoList.size() == 0)
+         if(toDoList.isEmpty())
         {
             throw new NullPointerException("Your to-do list is empty, please add at least one task.");
         }
-        else if(taskID < 0 || taskID >= toDoList.size())
+        Task currentTask = findTaskByID(idNum);
+        if(currentTask == null)
         {
-            throw new IndexOutOfBoundsException("Invalid input, please input an ID between 1 and the ID value of the last task you added.");
+            throw new IndexOutOfBoundsException("Invalid input, the Task ID number you entered does not exist.");
         }
-
-        Task currentTask = toDoList.get(taskID);
+        
         currentTask.changeStatusToComplete();
         System.out.println("The specified task has been marked as complete");
     }
     
 
     /*This method takes in a ID number for a specified task and marks the tasks as in-progress. It first checks whether the linked-list is empty and throws an NullPointerException if so.
-    Then it decrements the parameter idNum by 1 so it matches the indexing of a linked-list. It then checks whether the user entered a valid ID and if not, throws an IndexOutOfBoundsException.
-    Finally, it retireves the specified task in the linked-list, changes it status to in-progress using changeStatusToInProgress() from task.java, and then acknowledges the action to the user.
+    Then it calls findTaskByID to ensure the task ID exists and if not, throws an IndexOutOfBoundsException. Finally, it changes it status to in-progress using changeStatusToInProgress() from task.java, and then acknowledges the action to the user.
     */
     public void markTaskAsInProgress(int idNum) throws NullPointerException, IndexOutOfBoundsException
     {
-        int taskID = idNum - 1;
-        
-        if(toDoList.size() == 0)
+        if(toDoList.isEmpty())
         {
             throw new NullPointerException("Your to-do list is empty, please add at least one task.");
         }
-        else if(taskID < 0 || taskID >= toDoList.size())
+        Task currentTask = findTaskByID(idNum);
+        if(currentTask == null)
         {
-            throw new IndexOutOfBoundsException("Invalid input, please input an ID between 1 and the ID value of the last task you added.");
+            throw new IndexOutOfBoundsException("Invalid input, the Task ID number you entered does not exist.");
         }
         
-        Task currentTask = toDoList.get(taskID);
         currentTask.changeStatusToInProgress();
-        System.out.println("The specified task has been marked as in progress");
+        System.out.println("The specified task has been marked as in-progress");
     }
     
     /*This method filters all of the user's defined tasks by in-progress. The queue listQueue is used to store all of the tasks marked in-progress. Then the program verifies whether
@@ -223,5 +217,19 @@ public class ToDoList
             keyboard.next();
         }
         return keyboard.nextInt();
+    }
+    
+    //This method verifies a specified task ID exists in the linked list. If not, it returns null. If so, it returns the task with the specified ID.
+    private Task findTaskByID(int idNum)
+    {
+        for(Task currentTask : toDoList)
+        {
+            if(currentTask.getTaskID() == idNum)
+            {
+                return currentTask;
+            }
+
+        }
+        return null;
     }
 }

@@ -50,7 +50,7 @@ public class application
             {  
                 list.filterByInProgress();
                 System.out.println("Please enter the ID number of the task you wish to be marked as complete.");
-                int userNum = keyboard.nextInt();
+                int userNum = readInt(keyboard);
 
                 try
                 {
@@ -68,7 +68,7 @@ public class application
             {
                 list.filterByCompleted();
                 System.out.println("Please enter the ID number of the task you wish to be marked as in-progress.");
-                int userNum = keyboard.nextInt();
+                int userNum = readInt(keyboard);
                 try
                 {
                 list.markTaskAsInProgress(userNum);
