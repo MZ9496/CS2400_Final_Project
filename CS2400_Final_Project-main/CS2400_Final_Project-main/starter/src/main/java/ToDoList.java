@@ -272,13 +272,14 @@ public class ToDoList
     public void searchTask(int idNum)
     {
 
-        for(Task currentTask : toDoList)
+       Task selectedTask = findTaskByID(idNum);
+        if(selectedTask != null)
         {
-            if(currentTask.getTaskID() == idNum)
-            {
-                currentTask.printTask();
-            }
-
+        selectedTask.printTask();
+        }
+        else
+        {
+           System.out.println("The ID number you entered does not exist. Please try again.");
         }
         
     }

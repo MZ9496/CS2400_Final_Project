@@ -48,8 +48,7 @@ integer value -> O(n) time
 - updateTask() -> updates task to Linked List by calling constructors in Task.java -> O(n) time
 - deleteTask() -> utilizes findTaskByID (O(n)), Conditional statement that evaluates if 
 queue is empty (O(1)) -> O(n) time
-- searchTask() -> uses for loop dependent on the size of the linked list (O(n)), conditional
-statement in loop (O(n)), print task (O(1)) -> O(n) time
+- searchTask() -> calls findTaskByID() method (O(n)), conditional statement outside loop (O(1)) -> O(n) time
 - sortByTitle() -> ArrayList sorting algorithm utilized requiring O(n log n), For loop dependent
 on size of linked list (O(n)) -> O(n log n) time
 - saveTxt() -> String declaration for name of text file (O(1)), Opening of file stream utilizing

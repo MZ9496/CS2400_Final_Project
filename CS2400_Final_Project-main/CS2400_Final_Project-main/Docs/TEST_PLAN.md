@@ -15,7 +15,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 Pizza
 Invalid input. Please enter an integer value
 
@@ -32,7 +32,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 Pizza
 Invalid input. Please enter an integer value
 $
@@ -50,7 +50,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+...
 3
 Enter either 1 to view next item in your to do list or enter 2 to quit.
 Burger
@@ -67,7 +67,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 
 2. Out of Bounds Testing
 
@@ -84,7 +84,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 10000
 Exiting program.
 
@@ -100,7 +100,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 3
 Enter either 1 to view next item in your to do list or enter 2 to quit.
 5
@@ -113,7 +113,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 
  - Entering an invalid task ID number when trying to mark a task as complete
 
@@ -127,7 +127,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+...
 4
 Task ID: 1      Task Title: Clean Bathroom      Task Description: Clean sink, wipe counters, spray mirrors      Due Date: December 9th     Status: In Progress
 
@@ -146,7 +146,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 
 3. Empty Linked List or Queue
 
@@ -163,7 +163,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+...
 2
 Your to-do list is empty, please add at least one task.
 Please make one of the following selections
@@ -174,7 +174,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 
  - Marking a Task as Complete when there are no tasks
 
@@ -189,7 +189,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 4
 Either your to-do list is empty or no tasks are marked as in progress.
 Please verify that your list has at least one task and that you have at least one task marked as in progress.
@@ -208,7 +208,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+...
 7
 Either your to-do list is empty or no tasks are marked as in progress.
 Please verify that your list has at least one task and that you have at least one task marked as in progress.
@@ -220,7 +220,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 
  - Filter tasks by completed when there are no tasks marked as completed
 
@@ -234,7 +234,7 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...
 6
 Either your to-do list is empty or no tasks are marked as complete.
 Please verify that your list has at least one task and that you have at least one task marked as complete.
@@ -246,4 +246,4 @@ Please make one of the following selections
  Mark Task as In-Progress(5)
  Filter by Completed Tasks(6)
  Filter by Tasks In-Progress(7)
- Exit(Enter any number besides 1-7)
+ ...

@@ -58,9 +58,16 @@ errands they need to complete.
    the queue is cleared before the method terminates
    6. The user cannot set a custom task status, thus it can only by in-progress or completed.
 
-- Core Searching / Sorting Algorithm:
+- Core Searching / Sorting Algorithms:
+1. Searching by Task ID has a user inputted integer as the argument. It iterates through the linked list to find the corresponding task ID. If it exists, it prints out the     
+contents of the task using the printTask() method. If not, it returns null and prints to the user that the task ID does not exist.
+2. When filtering by complete, the program iterates through the linked list and adds any task in the list whose status is marked as complete to the queue. Then, the program 
+checks whether the queue is empty. Ifso, it means no tasks are marked as complete and the program and the program acknowledges it to the user and exits the method. If the 
+queue is full, it removes the task at the front of the queue and prints it using printTask(), repeating it until the queue is empty.
+3. When sorting tasks by title, our algorithm sorts the linked-list alphabetically using the built-in Comparator functionality and ignoring case-sensitivity. It then iterates 
+through the sorted linked list and prints out all of the tasks, now sorted alphabetically.
 
-- Demo Video Link: 
+- Demo Video Link: https://www.youtube.com/watch?v=pOAvjpyMaKM  
 
 - Generative AI use: Both Claude Code and Integrated Github Copilot in VS Code were used in this
 program for assisiting in debugging our code and ensuring that any potential user input
