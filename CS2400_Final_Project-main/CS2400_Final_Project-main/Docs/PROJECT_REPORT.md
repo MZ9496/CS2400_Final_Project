@@ -72,5 +72,5 @@ through the sorted linked list and prints out all of the tasks, now sorted alpha
 - Generative AI use: Both Claude Code and Integrated Github Copilot in VS Code were used in this
 program for assisiting in debugging our code and ensuring that any potential user input
 would not cause the program to throw an unhandled exception and crash the program. AI was used
-to develop the readInt() and findTaskByID() methods. Overall, The core program logic and data 
-structures within our program were developed by humans and without the use of generative AI.
+to develop the readInt() and findTaskByID() methods. Claude Code generated the J-Unit tests for ToDoList.java. Overall, The core program logic and data structures within our 
+program were developed by humans and without the use of generative AI.
